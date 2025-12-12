@@ -3,9 +3,44 @@
   "configurations": [
     {
       "type": "java",
+      "name": "Lab6App",
+      "request": "launch",
+      "mainClass": "KI_301.Hnidets.Lab6.Lab6App",
+      "projectName": ""
+    },
+    {
+      "type": "java",
+      "name": "Lab5App",
+      "request": "launch",
+      "mainClass": "KI_301.Hnidets.Lab5.Lab5App",
+      "projectName": ""
+    },
+    {
+      "type": "java",
+      "name": "Lab4App",
+      "request": "launch",
+      "mainClass": "KI_301.Hnidets.Lab4.Lab4App",
+      "projectName": ""
+    },
+    {
+      "type": "java",
+      "name": "TruckDriver",
+      "request": "launch",
+      "mainClass": "KI_301.Hnidets.Lab3.TruckDriver",
+      "projectName": ""
+    },
+    {
+      "type": "java",
+      "name": "CarDriver",
+      "request": "launch",
+      "mainClass": "KI_301.Hnidets.Lab2.CarDriver",
+      "projectName": ""
+    },
+    {
+      "type": "java",
       "name": "Run Lab 01",
       "request": "launch",
-      "mainClass": "app.Main", // Якщо у вас є LAB_01, залиште це
+      "mainClass": "app.Main",
       "projectName": "LAB_01"
     },
     {

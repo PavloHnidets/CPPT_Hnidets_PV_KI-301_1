@@ -17,7 +17,7 @@ public class Main {
         filler = in.next().charAt(0);
 
         arr = new char[n][n];
-        for (int i = 0; i < n; i++) {
+        for (int i = 0; i < n; i+=1) {
             for (int j = 0; j < n; j++) {
                 if (j >= i && j < n - i || j <= i && j >= n - i - 1)
                     arr[i][j] = filler;
@@ -26,7 +26,7 @@ public class Main {
             }
         }
 
-        // Вивід у файл
+        
         PrintWriter out = new PrintWriter(new File("output.txt"));
         for (int i = 0; i < n; i++) {
             for (int j = 0; j < n; j++) {

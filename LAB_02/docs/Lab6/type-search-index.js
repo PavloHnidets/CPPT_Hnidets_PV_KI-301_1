@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html","k":"18"},{"p":"KI_301.Shamryk.Lab6","l":"GoodsStorage"}];updateSearchResults();
